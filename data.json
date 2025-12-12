@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Brain Rot Classico",
+    "description": "Il Brain Rot originale, il primo ad essere stato introdotto nel gioco. Ha un aspetto cerebrale standard con venature verdi.",
+    "rarity": "Comune",
+    "quantity": 0,
+    "icon": "fa-brain",
+    "color": "#6c757d"
+  },
+  {
+    "id": 2,
+    "name": "Brain Rot Radioattivo",
+    "description": "Emette una leggera luminescenza verde ed è leggermente più grande del Brain Rot classico. Si ottiene esponendosi a radiazioni nel gioco.",
+    "rarity": "Raro",
+    "quantity": 0,
+    "icon": "fa-radiation",
+    "color": "#20c997"
+  },
+  {
+    "id": 3,
+    "name": "Brain Rot Infuocato",
+    "description": "Sembra costantemente in fiamme, ma non brucia chi lo tocca. Ottenibile solo durante eventi speciali legati al fuoco.",
+    "rarity": "Epico",
+    "quantity": 0,
+    "icon": "fa-fire",
+    "color": "#ff6b35"
+  },
+  {
+    "id": 4,
+    "name": "Brain Rot Glaciale",
+    "description": "Ricoperto di ghiaccio perpetuo che non si scioglie mai. Emette un freddo intenso ed è ottenibile solo nelle zone ghiacciate del gioco.",
+    "rarity": "Epico",
+    "quantity": 0,
+    "icon": "fa-snowflake",
+    "color": "#00b4d8"
+  },
+  {
+    "id": 5,
+    "name": "Brain Rot Dorato",
+    "description": "Un Brain Rot ricoperto d'oro puro, estremamente raro e prezioso. Simbolo di status tra i giocatori.",
+    "rarity": "Leggendario",
+    "quantity": 0,
+    "icon": "fa-crown",
+    "color": "#ffd700"
+  },
+  {
+    "id": 6,
+    "name": "Brain Rot Cristallino",
+    "description": "Completamente trasparente come il cristallo, riflette la luce creando effetti arcobaleno. Uno dei più belli esteticamente.",
+    "rarity": "Leggendario",
+    "quantity": 0,
+    "icon": "fa-gem",
+    "color": "#9d4edd"
+  },
+  {
+    "id": 7,
+    "name": "Brain Rot Oscuro",
+    "description": "Assorbe la luce intorno a sé, creando un alone di oscurità. Ottenibile solo durante eventi di Halloween.",
+    "rarity": "Mitico",
+    "quantity": 0,
+    "icon": "fa-moon",
+    "color": "#3a0ca3"
+  },
+  {
+    "id": 8,
+    "name": "Brain Rot Arcobaleno",
+    "description": "Cicla attraverso tutti i colori dell'arcobaleno. Estremamente raro, ottenibile solo completando tutte le missioni di un intero evento.",
+    "rarity": "Mitico",
+    "quantity": 0,
+    "icon": "fa-rainbow",
+    "color": "#ff006e"
+  },
+  {
+    "id": 9,
+    "name": "Brain Rot Robotico",
+    "description": "Meccanico con parti in metallo e LED lampeggianti. Ottenibile risolvendo complessi enigmi nel laboratorio segreto.",
+    "rarity": "Raro",
+    "quantity": 0,
+    "icon": "fa-robot",
+    "color": "#495057"
+  },
+  {
+    "id": 10,
+    "name": "Brain Rot Alieno",
+    "description": "Di origine extraterrestre, ha una forma non umanoide e colori psichedelici. Trovabile solo nelle nuove mappe spaziali.",
+    "rarity": "Epico",
+    "quantity": 0,
+    "icon": "fa-user-astronaut",
+    "color": "#38b000"
+  },
+  {
+    "id": 11,
+    "name": "Brain Rot Vampirico",
+    "description": "Ha piccole zanne e un colore rosso sangue. Ottenibile solo di notte nel gioco durante eventi speciali.",
+    "rarity": "Raro",
+    "quantity": 0,
+    "icon": "fa-skull",
+    "color": "#dc2f02"
+  },
+  {
+    "id": 12,
+    "name": "Brain Rot Fantasma",
+    "description": "Semitrasparente e fluttuante, emette un suono spettrale. Si ottiene esplorando le case abbandonate nella mappa.",
+    "rarity": "Epico",
+    "quantity": 0,
+    "icon": "fa-ghost",
+    "color": "#f8f9fa"
+  },
+  {
+    "id": 13,
+    "name": "Brain Rot Quantico",
+    "description": "Sembra esistere in più stati contemporaneamente, con effetti visivi ipnotici. Ottenibile completando sfide scientifiche.",
+    "rarity": "Leggendario",
+    "quantity": 0,
+    "icon": "fa-atom",
+    "color": "#560bad"
+  },
+  {
+    "id": 14,
+    "name": "Brain Rot Celestiale",
+    "description": "Sembra contenere un'intera galassia in miniatura. Il Brain Rot più raro in assoluto, ottenibile solo una volta all'anno.",
+    "rarity": "Esclusivo",
+    "quantity": 0,
+    "icon": "fa-star-and-crescent",
+    "color": "#ff9e00"
+  },
+  {
+    "id": 15,
+    "name": "Brain Rot Velenoso",
+    "description": "Gocciola una sostanza velenosa verde e emana vapori tossici. Ottenibile nelle paludi della mappa.",
+    "rarity": "Comune",
+    "quantity": 0,
+    "icon": "fa-skull-crossbones",
+    "color": "#70e000"
+  },
+  {
+    "id": 16,
+    "name": "Brain Rot Magnetico",
+    "description": "Attira oggetti metallici nelle vicinanze. Ottenibile risolvendo puzzle magnetici nel gioco.",
+    "rarity": "Raro",
+    "quantity": 0,
+    "icon": "fa-magnet",
+    "color": "#0466c8"
+  },
+  {
+    "id": 17,
+    "name": "Brain Rot Temporale",
+    "description": "Sembra distorto nel tempo, con effetti di slow motion intorno a sé. Ottenibile completando missioni temporali.",
+    "rarity": "Mitico",
+    "quantity": 0,
+    "icon": "fa-clock",
+    "color": "#c77dff"
+  },
+  {
+    "id": 18,
+    "name": "Brain Rot Mistico",
+    "description": "Avvolto in rune antiche che si illuminano magicamente. Ottenibile solo durante eventi magici.",
+    "rarity": "Epico",
+    "quantity": 0,
+    "icon": "fa-hat-wizard",
+    "color": "#9b5de5"
+  },
+  {
+    "id": 19,
+    "name": "Brain Rot Primordiale",
+    "description": "Sembra un fossile, antico e pieno di crepe luminose. Ottenibile scavando in determinate aree archeologiche.",
+    "rarity": "Leggendario",
+    "quantity": 0,
+    "icon": "fa-dragon",
+    "color": "#bc6c25"
+  },
+  {
+    "id": 20,
+    "name": "Brain Rot Cibernetico",
+    "description": "Mezzo organico e mezzo macchina, con circuiti esposti che pulsano. Ottenibile nel quartiere high-tech.",
+    "rarity": "Raro",
+    "quantity": 0,
+    "icon": "fa-microchip",
+    "color": "#00bbf9"
+  }
+]

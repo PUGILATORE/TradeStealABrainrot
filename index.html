@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steal a Brainrot - Trading Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+<body>
+    <!-- Modalità notturna toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle" aria-label="Cambia modalità notturna">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-brain"></i> Steal a Brainrot</h1>
+                <p>Piattaforma di trading per la comunità Roblox</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-users"></i> Chi Siamo</a></li>
+                    <li><a href="admin.html"><i class="fas fa-user-cog"></i> Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Colleziona e scambia i Brain Rot più rari!</h2>
+                <p>Unisciti alla comunità più attiva di Steal a Brainrot su Roblox. Trova, scambia e completa la tua collezione di Brain Rot con altri giocatori.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number" id="totalBrainrots">0</span>
+                        <span class="stat-label">Brain Rot totali</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="totalQuantity">0</span>
+                        <span class="stat-label">Disponibili per scambio</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="uniqueRarities">0</span>
+                        <span class="stat-label">Livelli di rarità</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="brainrot-illustration">
+                    <i class="fas fa-brain"></i>
+                    <div class="sparkles">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtri -->
+    <section class="filters">
+        <div class="container">
+            <h3><i class="fas fa-filter"></i> Filtra per Rarità</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-rarity="all">Tutti</button>
+                <button class="filter-btn" data-rarity="Comune">Comune</button>
+                <button class="filter-btn" data-rarity="Raro">Raro</button>
+                <button class="filter-btn" data-rarity="Epico">Epico</button>
+                <button class="filter-btn" data-rarity="Leggendario">Leggendario</button>
+                <button class="filter-btn" data-rarity="Mitico">Mitico</button>
+                <button class="filter-btn" data-rarity="Esclusivo">Esclusivo</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Cerca Brain Rot per nome...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista Brain Rot -->
+    <main class="container">
+        <div class="section-header">
+            <h2><i class="fas fa-brain"></i> Collezione Brain Rot</h2>
+            <p class="subtitle">Clicca su un Brain Rot per vedere i dettagli e le opzioni di scambio</p>
+        </div>
+        
+        <div class="brainrots-container" id="brainrotsContainer">
+            <!-- I Brain Rot verranno caricati dinamicamente qui -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Steal a Brainrot</h3>
+                    <p>Piattaforma non ufficiale creata dai fan per la comunità di Steal a Brainrot su Roblox.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-roblox"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Link Utili</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Chi Siamo</a></li>
+                        <li><a href="admin.html">Area Admin</a></li>
+                        <li><a href="https://www.roblox.com/games/15961587563858/Steal-a-Brainrot" target="_blank">Gioco su Roblox</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contatti</h3>
+                    <p>Per domande o suggerimenti:</p>
+                    <p>community@stealabrainrot.it</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Steal a Brainrot Trading Platform. Creato da Lorenzo e Tommaso.</p>
+                <p>Questo sito non è affiliato con Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal per dettagli Brain Rot -->
+    <div class="modal" id="brainrotModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- I dettagli del Brain Rot verranno caricati qui -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

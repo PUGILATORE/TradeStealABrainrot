@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Steal a Brainrot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+<body>
+    <!-- Modalità notturna toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle" aria-label="Cambia modalità notturna">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-brain"></i> Steal a Brainrot</h1>
+                <p>Piattaforma di trading per la comunità Roblox</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-users"></i> Chi Siamo</a></li>
+                    <li><a href="admin.html" class="active"><i class="fas fa-user-cog"></i> Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Area Login Admin -->
+    <section class="admin-login-section">
+        <div class="container">
+            <div class="admin-login-container">
+                <h2><i class="fas fa-lock"></i> Accesso Amministratore</h2>
+                <p>Inserisci le credenziali per accedere al pannello di gestione</p>
+                
+                <div class="login-form">
+                    <div class="form-group">
+                        <label for="username"><i class="fas fa-user"></i> Nome Utente</label>
+                        <input type="text" id="username" placeholder="Inserisci il nome utente">
+                    </div>
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-key"></i> Password</label>
+                        <input type="password" id="password" placeholder="Inserisci la password">
+                    </div>
+                    <button id="loginBtn" class="btn"><i class="fas fa-sign-in-alt"></i> Accedi</button>
+                    <div class="login-hint">
+                        <p><i class="fas fa-info-circle"></i> <strong>Credenziali predefinite:</strong> Username: <code>Admin</code> | Password: <code>Password</code></p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pannello Admin (inizialmente nascosto) -->
+            <div class="admin-panel" id="adminPanel" style="display: none;">
+                <div class="admin-header">
+                    <h2><i class="fas fa-cogs"></i> Pannello di Amministrazione</h2>
+                    <button id="logoutBtn" class="btn btn-outline"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                </div>
+                
+                <div class="admin-stats">
+                    <div class="admin-stat">
+                        <span class="stat-number" id="adminTotalBrainrots">0</span>
+                        <span class="stat-label">Brain Rot Totali</span>
+                    </div>
+                    <div class="admin-stat">
+                        <span class="stat-number" id="adminTotalQuantity">0</span>
+                        <span class="stat-label">Quantità Totale</span>
+                    </div>
+                    <div class="admin-stat">
+                        <span class="stat-number" id="adminLastUpdate">-</span>
+                        <span class="stat-label">Ultimo Aggiornamento</span>
+                    </div>
+                </div>
+                
+                <div class="admin-actions">
+                    <h3><i class="fas fa-sync-alt"></i> Azioni Rapide</h3>
+                    <div class="action-buttons">
+                        <button id="resetAllBtn" class="btn btn-warning"><i class="fas fa-undo"></i> Reset Tutte le Quantità</button>
+                        <button id="exportDataBtn" class="btn btn-secondary"><i class="fas fa-download"></i> Esporta Dati</button>
+                        <button id="importDataBtn" class="btn btn-secondary"><i class="fas fa-upload"></i> Importa Dati</button>
+                    </div>
+                </div>
+                
+                <div class="brainrot-management">
+                    <h3><i class="fas fa-edit"></i> Gestione Brain Rot</h3>
+                    <p>Modifica la quantità disponibile per ciascun Brain Rot. I cambiamenti vengono salvati automaticamente.</p>
+                    
+                    <div class="search-box">
+                        <input type="text" id="adminSearchInput" placeholder="Cerca Brain Rot per nome o rarità...">
+                        <button id="adminSearchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                    
+                    <div class="admin-brainrots-container" id="adminBrainrotsContainer">
+                        <!-- I Brain Rot con controlli di modifica verranno caricati qui -->
+                    </div>
+                </div>
+                
+                <div class="admin-notes">
+                    <h3><i class="fas fa-sticky-note"></i> Note per l'Amministratore</h3>
+                    <ul>
+                        <li>Le modifiche alle quantità vengono salvate automaticamente nel localStorage del browser.</li>
+                        <li>Per resettare tutte le quantità a 0, utilizza il pulsante "Reset Tutte le Quantità".</li>
+                        <li>Puoi esportare i dati correnti in un file JSON per backup.</li>
+                        <li>Per importare dati, assicurati che il file JSON abbia la stessa struttura di quello esportato.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Steal a Brainrot</h3>
+                    <p>Piattaforma non ufficiale creata dai fan per la comunità di Steal a Brainrot su Roblox.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-roblox"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Link Utili</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Chi Siamo</a></li>
+                        <li><a href="admin.html">Area Admin</a></li>
+                        <li><a href="https://www.roblox.com/games/15961587563858/Steal-a-Brainrot" target="_blank">Gioco su Roblox</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contatti</h3>
+                    <p>Per domande o suggerimenti:</p>
+                    <p>community@stealabrainrot.it</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Steal a Brainrot Trading Platform. Creato da Lorenzo e Tommaso.</p>
+                <p>Questo sito non è affiliato con Roblox Corporation.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Import Data Modal -->
+    <div class="modal" id="importModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2><i class="fas fa-upload"></i> Importa Dati</h2>
+            <div class="modal-body">
+                <p>Seleziona un file JSON precedentemente esportato per importare i dati.</p>
+                <div class="form-group">
+                    <label for="jsonFile">File JSON</label>
+                    <input type="file" id="jsonFile" accept=".json">
+                </div>
+                <div class="modal-actions">
+                    <button id="confirmImportBtn" class="btn btn-primary">Importa</button>
+                    <button id="cancelImportBtn" class="btn btn-outline">Annulla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
